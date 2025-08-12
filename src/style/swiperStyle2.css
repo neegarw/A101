@@ -1,0 +1,56 @@
+/* Bütün bulletlər - dairəvi */
+.swiper-pagination-bullet {
+  width: 6px;
+  height: 6px;
+  background-color: #fff;
+  border-radius: 50%;
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #fff;
+  width: 14px;
+  height: 6px;
+  border-radius: 10px;
+  opacity: 1;
+}
+
+.swiper-pagination {
+  position: absolute !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  bottom: 10px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(130, 127, 127, 0.518);
+  height: 15px !important;
+  border-radius: 15px;
+  z-index: 9999;
+  width: 80% !important;
+}
+
+@media (min-width: 640px) {
+  .swiper-pagination {
+    width: 40% !important;
+  }
+}
+
+@media (min-width: 768px) {
+  .swiper-pagination {
+    width: 30% !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .swiper-pagination {
+    width: 25% !important;
+  }
+}
+
+@media (min-width: 1280px) {
+  .swiper-pagination {
+    width: 20% !important;
+  }
+}

@@ -1,0 +1,7 @@
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 20px !important;
+  color: black !important;
+  top: 50% !important;
+  transform: translateY(-70%) !important;
+}
